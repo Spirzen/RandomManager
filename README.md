@@ -31,7 +31,7 @@ npm run preview
 $env:GITHUB_PAGES_BASE="./"; npm run build
 ```
 
-Для репозитория `RandomManager` workflow уже подставляет `base: /RandomManager/`.
+Workflow собирает с `base: ./` — относительные пути работают и на `github.io/RandomManager/`, и на custom domain в корне (например `random.spirzen.ru`).
 
 ## Android-приложение
 
