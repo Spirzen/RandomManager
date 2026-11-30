@@ -4,7 +4,8 @@ import type { CatalogKind } from '../types';
 import { TabNav } from './TabNav';
 import styles from './Header.module.css';
 
-const IT_UNIVERSE_URL = 'https://spirzen.ru';
+const SPIRZEN_URL = 'https://spirzen.ru';
+const SCHOOL_URL = 'https://it-un.ru';
 const APK_URL = `${import.meta.env.BASE_URL}RandomManagerMobile.apk`;
 
 interface HeaderProps {
@@ -51,14 +52,24 @@ export function Header({
           </a>
           <a
             className={styles.itLink}
-            href={IT_UNIVERSE_URL}
+            href={SPIRZEN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Вселенная IT — перейти на spirzen.ru"
+            aria-label="Spirzen — открытая энциклопедия"
           >
-            <span className={styles.itFull}>Вселенная IT</span>
+            <span className={styles.itFull}>Spirzen</span>
             <span className={styles.itShort} aria-hidden>
-              IT
+              Энц.
+            </span>
+          </a>
+          <a
+            className={styles.itLink}
+            href={SCHOOL_URL}
+            aria-label="Вселенная ИТ — перейти на it-un.ru"
+          >
+            <span className={styles.itFull}>Вселенная ИТ</span>
+            <span className={styles.itShort} aria-hidden>
+              ИТ
             </span>
           </a>
           <button

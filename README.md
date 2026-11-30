@@ -57,7 +57,7 @@ APK лежит в [`public/RandomManagerMobile.apk`](public/RandomManagerMobile.
 
 | Команда | Источник |
 |---------|----------|
-| `npm run import:games:mdx` | IT Universe `docs/tools/games/4.mdx` — полный алфавитный список |
+| `npm run import:games:mdx` | Spirzen `docs/tools/games/4.mdx` — полный алфавитный список |
 | `npm run import:games:steam` | [Steam Charts — сейчас играют](https://store.steampowered.com/charts/mostplayed?l=russian) (топ‑100, ~1 мин) |
 | `npm run import:games:wiki` | [Wikipedia — best-selling video games](https://en.wikipedia.org/wiki/List_of_best-selling_video_games) (~50 позиций) |
 
@@ -107,7 +107,7 @@ C4Context
   System_Ext(steam, "Steam Charts", "import:games:steam")
   System_Ext(wiki, "Wikipedia", "import:games:wiki, import:movies:imdb-wiki")
   System_Ext(kp, "Kinopoisk / TSV / lists", "import:movies:*")
-  System_Ext(mdx, "IT Universe MDX", "import:games:mdx")
+  System_Ext(mdx, "Spirzen MDX", "import:games:mdx")
 
   System(admin, "Local Admin", "Dev CRUD UI :5174 → data/*.json (gitignored)")
   System(scripts, "Import scripts", "Node .mjs → merge/dedupe data/*.json (gitignored)")
